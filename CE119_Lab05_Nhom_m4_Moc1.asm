@@ -1,6 +1,6 @@
 #---------------------------------------------------------------------------------
 # KIEM THU MOC 1 (BO SINH MA)
-# Nhom: m = 4 (TV1 - 25521860 phu trach)
+# Nhom: m = 4 (Truong Quang Tien - 25521860 phu trach)
 # Muc dich : Goi truc tiep gen_var, gen_const, gen_op, gen_end theo Bang 6
 #            cho cau e = a + (b - 3), in ma may hexa, chay bang jalr va in ket qua
 # Ket qua  : a = 14, b = 25 -> e = 36 (= a + 22)
