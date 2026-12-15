@@ -1,12 +1,10 @@
-# ==============================================================================
-# CE119 - Thuc hanh Kien truc May tinh - LAB 05
-# MO HINH KIEM THU MOC 1 (GIAI DOAN 1 - BO SINH MA)
-#
+#---------------------------------------------------------------------------------
+# KIEM THU MOC 1 (BO SINH MA)
 # Nhom: m = 4 (TV1 - 25521860 phu trach)
 # Muc dich : Goi truc tiep gen_var, gen_const, gen_op, gen_end theo Bang 6
-#            cho cau e = a + (b - 3), in ma may hexa, chay bang jalr va in $v0.
-# Ket qua  : a = 14, b = 25 -> e = 14 + (25 - 3) = 36 (= a + 22).
-# ==============================================================================
+#            cho cau e = a + (b - 3), in ma may hexa, chay bang jalr va in ket qua
+# Ket qua  : a = 14, b = 25 -> e = 36 (= a + 22)
+# ----------------------------------------------------------------------------------
 
 .data
 vars:       .word 14, 25, 3, 96, 0, 0, 0, 0
