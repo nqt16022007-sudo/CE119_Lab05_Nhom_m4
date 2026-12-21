@@ -155,7 +155,7 @@ gen_var:
 #----------------------------------------------------------------
 # Thu tuc: gen_op
 # Tham so: $a0 = ky tu phep toan ( '+', '-' hoac '>' )
-# Ket qua: Sinh TR(d - 2) = TR(d - 2) phÈp TR(d - 1), ghi vao code va giam d xuong 1
+# Ket qua: Sinh TR(d - 2) = TR(d - 2) ph√©p TR(d - 1), ghi vao code va giam d xuong 1
 # Thanh ghi thay doi: $a0-$a3, $t0-$t5, $v0, $s1, $s2
 #----------------------------------------------------------------
 gen_op:
@@ -175,7 +175,7 @@ gen_op:
 	bne	 $t5, $t0, gen_op_normal
 	
 gen_op_try_o1:
-# Doc lenh vua sinh ra v‡ kiem tra co phai la addi TR(d-1), $zero, n
+# Doc lenh vua sinh ra v√† kiem tra co phai la addi TR(d-1), $zero, n
 	lw 	 $t3, -4($s1)
 	srl	 $t4, $t3, 16		# op | rs | rt
 	ori	 $t0, $t2, 0x2000	# addi | $zero | TR(d-1)	
